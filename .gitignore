@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+cassava_dataset/
+*.keras
+*.h5
+*.zip
+.vscode/
+notebooks/

@@ -9,6 +9,13 @@ from gemini_explanation import analyze_leaf_image
 load_dotenv()
 
 api_key = os.getenv("GEMINI_API_KEY")
+
+if not api_key:
+    try:
+        api_key = st.secrets["GEMINI_API_KEY"]
+    except Exception:
+        api_key = None
+
 client = genai.Client(api_key=api_key) if api_key else None
 
 # Page configuration
